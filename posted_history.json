@@ -47,7 +47,8 @@
     "Procedural generation in game design",
     "Scoping a Project",
     "Game Development Job Interview Preparation",
-    "The philosophy of game design choices"
+    "The philosophy of game design choices",
+    "The importance of technical documentation"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -57,7 +58,7 @@
     "https://www.gamesindustry.biz/how-to-protect-your-ip-against-the-army-of-ai-clones",
     "https://www.gamesindustry.biz/unreal-engine-6-wont-include-blueprints-or-actor-gameplay-framework"
   ],
-  "category_index": 0,
+  "category_index": 1,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -205,14 +206,14 @@
     "ac2.jpg",
     "ac1.jpg",
     "ac3.jpg",
-    "cod1.jpg",
-    "cod2.jpg",
-    "cod4.jpg",
+    "cod3.jpg",
     "cod5.jpg",
     "cod7.jpg",
-    "cod8.jpg",
-    "cod3.jpg",
-    "cod6.jpg"
+    "cod2.jpg",
+    "cod6.jpg",
+    "cod4.jpg",
+    "cod1.jpg",
+    "cod8.jpg"
   ],
   "bot_posts": {
     "instagram": [
@@ -262,7 +263,8 @@
       "6b0acbaf0f9559e0ce10910e",
       "6b0c20a5d3271b9fa21ece46",
       "6b0d8db8b822881ba1ae2f96",
-      "6b0f4616667b9591ece6d26c"
+      "6b0f4616667b9591ece6d26c",
+      "6b10e0ebf2ff418fa8a600d1"
     ]
   }
 }
