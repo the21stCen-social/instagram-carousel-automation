@@ -48,7 +48,8 @@
     "Scoping a Project",
     "Game Development Job Interview Preparation",
     "The philosophy of game design choices",
-    "The importance of technical documentation"
+    "The importance of technical documentation",
+    "Unity and Google Play Developer Training"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -56,9 +57,10 @@
     "https://80.lv/articles/second-life-wants-its-23-year-old-world-to-be-a-modern-game-platform/",
     "https://www.gamesindustry.biz/its-such-a-massively-underserved-market-in-the-gaming-industry-the-creators-of-dressmaker-on-why-more-games-should-be-aimed-at-women",
     "https://www.gamesindustry.biz/how-to-protect-your-ip-against-the-army-of-ai-clones",
-    "https://www.gamesindustry.biz/unreal-engine-6-wont-include-blueprints-or-actor-gameplay-framework"
+    "https://www.gamesindustry.biz/unreal-engine-6-wont-include-blueprints-or-actor-gameplay-framework",
+    "https://unity.com/blog/google-play-unity-program"
   ],
-  "category_index": 1,
+  "category_index": 2,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -213,7 +215,14 @@
     "cod6.jpg",
     "cod4.jpg",
     "cod1.jpg",
-    "cod8.jpg"
+    "cod8.jpg",
+    "cod15.jpg",
+    "cod10.jpg",
+    "cod14.jpg",
+    "cod16.jpg",
+    "cod13.jpg",
+    "cod11.jpg",
+    "cod12.jpg"
   ],
   "bot_posts": {
     "instagram": [
@@ -264,7 +273,8 @@
       "6b0c20a5d3271b9fa21ece46",
       "6b0d8db8b822881ba1ae2f96",
       "6b0f4616667b9591ece6d26c",
-      "6b10e0ebf2ff418fa8a600d1"
+      "6b10e0ebf2ff418fa8a600d1",
+      "6b12482b50a418a646334cf6"
     ]
   }
 }
