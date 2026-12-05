@@ -49,7 +49,8 @@
     "Game Development Job Interview Preparation",
     "The philosophy of game design choices",
     "The importance of technical documentation",
-    "Unity and Google Play Developer Training"
+    "Unity and Google Play Developer Training",
+    "Godot Signal System"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -60,7 +61,7 @@
     "https://www.gamesindustry.biz/unreal-engine-6-wont-include-blueprints-or-actor-gameplay-framework",
     "https://unity.com/blog/google-play-unity-program"
   ],
-  "category_index": 2,
+  "category_index": 3,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -222,7 +223,15 @@
     "cod16.jpg",
     "cod13.jpg",
     "cod11.jpg",
-    "cod12.jpg"
+    "cod12.jpg",
+    "pop12.jpg",
+    "pop8.jpg",
+    "pop15.jpg",
+    "pop14.jpg",
+    "pop9.jpg",
+    "pop13.jpg",
+    "pop10.jpg",
+    "pop11.jpg"
   ],
   "bot_posts": {
     "instagram": [
@@ -274,7 +283,8 @@
       "6b0d8db8b822881ba1ae2f96",
       "6b0f4616667b9591ece6d26c",
       "6b10e0ebf2ff418fa8a600d1",
-      "6b12482b50a418a646334cf6"
+      "6b12482b50a418a646334cf6",
+      "6b1409721761efaf0031738f"
     ]
   }
 }
