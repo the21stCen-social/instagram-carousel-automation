@@ -51,7 +51,8 @@
     "The importance of technical documentation",
     "Unity and Google Play Developer Training",
     "Godot Signal System",
-    "The Principle of Game State Readability"
+    "The Principle of Game State Readability",
+    "2D versus 3D game art"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -62,7 +63,7 @@
     "https://www.gamesindustry.biz/unreal-engine-6-wont-include-blueprints-or-actor-gameplay-framework",
     "https://unity.com/blog/google-play-unity-program"
   ],
-  "category_index": 4,
+  "category_index": 5,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -130,14 +131,6 @@
     "tes.jpg",
     "cod.jpg",
     "pokemon.jpg",
-    "g4.jpg",
-    "g8.jpg",
-    "g6.jpg",
-    "g1.jpg",
-    "g7.jpg",
-    "g5.jpg",
-    "g2.jpg",
-    "g3.jpg",
     "pixel-1.jpg",
     "pixel-6.jpg",
     "pixel-7.jpg",
@@ -232,11 +225,18 @@
     "pop10.jpg",
     "pop9.jpg",
     "pop15.jpg",
-    "pop11.jpg"
+    "pop11.jpg",
+    "g1.jpg",
+    "g5.jpg",
+    "g6.jpg",
+    "g7.jpg",
+    "g3.jpg",
+    "g2.jpg",
+    "g8.jpg",
+    "g4.jpg"
   ],
   "bot_posts": {
     "instagram": [
-      "6ad05b867b2b6a2866e40513",
       "6ad1e3b19597cd166274291a",
       "6ad32ea20a208cb3230fe302",
       "6ad45b8e0a208cb323502cfe",
@@ -285,7 +285,8 @@
       "6b10e0ebf2ff418fa8a600d1",
       "6b12482b50a418a646334cf6",
       "6b1409721761efaf0031738f",
-      "6b155a341c202fc1dc892f6e"
+      "6b155a341c202fc1dc892f6e",
+      "6b19919d214d951b60d1df2d"
     ]
   }
 }
