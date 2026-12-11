@@ -53,7 +53,8 @@
     "Godot Signal System",
     "The Principle of Game State Readability",
     "2D versus 3D game art",
-    "Launching games on Steam"
+    "Launching games on Steam",
+    "Freelancing as a Game Developer"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -64,7 +65,7 @@
     "https://www.gamesindustry.biz/unreal-engine-6-wont-include-blueprints-or-actor-gameplay-framework",
     "https://unity.com/blog/google-play-unity-program"
   ],
-  "category_index": 6,
+  "category_index": 7,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -227,18 +228,17 @@
     "pop9.jpg",
     "pop15.jpg",
     "pop11.jpg",
+    "g8.jpg",
+    "g1.jpg",
+    "g3.jpg",
+    "g6.jpg",
+    "g2.jpg",
     "g4.jpg",
     "g5.jpg",
-    "g2.jpg",
-    "g3.jpg",
-    "g1.jpg",
-    "g6.jpg",
-    "g7.jpg",
-    "g8.jpg"
+    "g7.jpg"
   ],
   "bot_posts": {
     "instagram": [
-      "6ad32ea20a208cb3230fe302",
       "6ad45b8e0a208cb323502cfe",
       "6ad45dd20b0d72757a0bda80",
       "6ad72ef895f8ed1a3c825286",
@@ -287,7 +287,8 @@
       "6b1409721761efaf0031738f",
       "6b155a341c202fc1dc892f6e",
       "6b19919d214d951b60d1df2d",
-      "6b1af961abecacc767af5ff9"
+      "6b1af961abecacc767af5ff9",
+      "6b1c5c412db604a5089ea021"
     ]
   }
 }
