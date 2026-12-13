@@ -55,7 +55,8 @@
     "2D versus 3D game art",
     "Launching games on Steam",
     "Freelancing as a Game Developer",
-    "The Nature of Playable Ideas"
+    "The Nature of Playable Ideas",
+    "The importance of modular game design"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -66,7 +67,7 @@
     "https://www.gamesindustry.biz/unreal-engine-6-wont-include-blueprints-or-actor-gameplay-framework",
     "https://unity.com/blog/google-play-unity-program"
   ],
-  "category_index": 0,
+  "category_index": 1,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -237,18 +238,17 @@
     "g4.jpg",
     "g5.jpg",
     "g7.jpg",
-    "cotl6.jpg",
+    "cotl2.jpg",
     "cotl1.jpg",
-    "cotl8.jpg",
+    "cotl6.jpg",
+    "cotl4.jpg",
     "cotl3.jpg",
     "cotl5.jpg",
-    "cotl4.jpg",
-    "cotl2.jpg",
-    "cotl7.jpg"
+    "cotl7.jpg",
+    "cotl8.jpg"
   ],
   "bot_posts": {
     "instagram": [
-      "6ad45dd20b0d72757a0bda80",
       "6ad72ef895f8ed1a3c825286",
       "6ad8805472c27851146906be",
       "6ad9d266e6aee73a2b157fea",
@@ -297,7 +297,8 @@
       "6b19919d214d951b60d1df2d",
       "6b1af961abecacc767af5ff9",
       "6b1c5c412db604a5089ea021",
-      "6b1d9d14f30f22d706e33c03"
+      "6b1d9d14f30f22d706e33c03",
+      "6b1ee86e409ff95798894580"
     ]
   }
 }
