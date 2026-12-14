@@ -56,7 +56,8 @@
     "Launching games on Steam",
     "Freelancing as a Game Developer",
     "The Nature of Playable Ideas",
-    "The importance of modular game design"
+    "The importance of modular game design",
+    "Immens AI game engine announcement"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -65,9 +66,10 @@
     "https://www.gamesindustry.biz/its-such-a-massively-underserved-market-in-the-gaming-industry-the-creators-of-dressmaker-on-why-more-games-should-be-aimed-at-women",
     "https://www.gamesindustry.biz/how-to-protect-your-ip-against-the-army-of-ai-clones",
     "https://www.gamesindustry.biz/unreal-engine-6-wont-include-blueprints-or-actor-gameplay-framework",
-    "https://unity.com/blog/google-play-unity-program"
+    "https://unity.com/blog/google-play-unity-program",
+    "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer"
   ],
-  "category_index": 1,
+  "category_index": 2,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -245,11 +247,18 @@
     "cotl3.jpg",
     "cotl5.jpg",
     "cotl7.jpg",
-    "cotl8.jpg"
+    "cotl8.jpg",
+    "alto6.jpg",
+    "alto8.jpg",
+    "alto5.jpg",
+    "alto3.jpg",
+    "alto7.jpg",
+    "alto4.png",
+    "alto1.jpg",
+    "alto2.png"
   ],
   "bot_posts": {
     "instagram": [
-      "6ad72ef895f8ed1a3c825286",
       "6ad8805472c27851146906be",
       "6ad9d266e6aee73a2b157fea",
       "6adb22e3b548d29b74038747",
@@ -298,7 +307,8 @@
       "6b1af961abecacc767af5ff9",
       "6b1c5c412db604a5089ea021",
       "6b1d9d14f30f22d706e33c03",
-      "6b1ee86e409ff95798894580"
+      "6b1ee86e409ff95798894580",
+      "6b205007d6af2708131110b8"
     ]
   }
 }
