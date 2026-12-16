@@ -57,7 +57,8 @@
     "Freelancing as a Game Developer",
     "The Nature of Playable Ideas",
     "The importance of modular game design",
-    "Immens AI game engine announcement"
+    "Immens AI game engine announcement",
+    "Using Unity ScriptableObjects for Data Management"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -69,7 +70,7 @@
     "https://unity.com/blog/google-play-unity-program",
     "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer"
   ],
-  "category_index": 2,
+  "category_index": 3,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -255,11 +256,17 @@
     "alto7.jpg",
     "alto4.png",
     "alto1.jpg",
-    "alto2.png"
+    "alto2.png",
+    "bsr6.png",
+    "bsr5.jpg",
+    "bsr2.png",
+    "bsr1.jpg",
+    "bsr3.png",
+    "bsr4.jpg",
+    "bsr7.jpg"
   ],
   "bot_posts": {
     "instagram": [
-      "6ad8805472c27851146906be",
       "6ad9d266e6aee73a2b157fea",
       "6adb22e3b548d29b74038747",
       "6adc6df43d5b27036b74aa42",
@@ -308,7 +315,8 @@
       "6b1c5c412db604a5089ea021",
       "6b1d9d14f30f22d706e33c03",
       "6b1ee86e409ff95798894580",
-      "6b205007d6af2708131110b8"
+      "6b205007d6af2708131110b8",
+      "6b21d48371a67a0ed8d82baf"
     ]
   }
 }
