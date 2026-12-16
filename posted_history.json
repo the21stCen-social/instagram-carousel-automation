@@ -58,7 +58,8 @@
     "The Nature of Playable Ideas",
     "The importance of modular game design",
     "Immens AI game engine announcement",
-    "Using Unity ScriptableObjects for Data Management"
+    "Using Unity ScriptableObjects for Data Management",
+    "The Principle of Input Buffering"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -70,7 +71,7 @@
     "https://unity.com/blog/google-play-unity-program",
     "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer"
   ],
-  "category_index": 3,
+  "category_index": 4,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -257,17 +258,16 @@
     "alto4.png",
     "alto1.jpg",
     "alto2.png",
+    "bsr2.png",
     "bsr6.png",
     "bsr5.jpg",
-    "bsr2.png",
-    "bsr1.jpg",
     "bsr3.png",
     "bsr4.jpg",
+    "bsr1.jpg",
     "bsr7.jpg"
   ],
   "bot_posts": {
     "instagram": [
-      "6ad9d266e6aee73a2b157fea",
       "6adb22e3b548d29b74038747",
       "6adc6df43d5b27036b74aa42",
       "6addc4056887a2efc1f7343b",
@@ -316,7 +316,8 @@
       "6b1d9d14f30f22d706e33c03",
       "6b1ee86e409ff95798894580",
       "6b205007d6af2708131110b8",
-      "6b21d48371a67a0ed8d82baf"
+      "6b21d48371a67a0ed8d82baf",
+      "6b22a7e8744d71b5eb8737bf"
     ]
   }
 }
