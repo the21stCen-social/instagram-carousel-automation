@@ -61,7 +61,8 @@
     "Using Unity ScriptableObjects for Data Management",
     "The Principle of Input Buffering",
     "Game Engine Choice: Proprietary vs Off-the-Shelf",
-    "Game Jam Survival Strategies"
+    "Game Jam Survival Strategies",
+    "Building a Game Development Portfolio"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -73,7 +74,7 @@
     "https://unity.com/blog/google-play-unity-program",
     "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer"
   ],
-  "category_index": 6,
+  "category_index": 7,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -267,18 +268,17 @@
     "bsr4.jpg",
     "bsr1.jpg",
     "bsr7.jpg",
-    "shooter5.jpg",
-    "shooter1.jpg",
-    "shooter4.jpg",
     "shooter2.jpg",
     "shooter6.jpg",
-    "shooter8.jpg",
+    "shooter7.jpg",
+    "shooter1.jpg",
+    "shooter5.jpg",
+    "shooter4.jpg",
     "shooter3.jpg",
-    "shooter7.jpg"
+    "shooter8.jpg"
   ],
   "bot_posts": {
     "instagram": [
-      "6addc4056887a2efc1f7343b",
       "6adf1f9ea4ca599b2445989c",
       "6ae06ff8bb05e759120585e1",
       "6ae1cbec5719a3c4c810e7d7",
@@ -327,7 +327,8 @@
       "6b21d48371a67a0ed8d82baf",
       "6b22a7e8744d71b5eb8737bf",
       "6b25084b56e670e556ccac8b",
-      "6b26538226775268ff40e4ba"
+      "6b26538226775268ff40e4ba",
+      "6b27a5a5c7a6e541bd26d665"
     ]
   }
 }
