@@ -62,7 +62,8 @@
     "The Principle of Input Buffering",
     "Game Engine Choice: Proprietary vs Off-the-Shelf",
     "Game Jam Survival Strategies",
-    "Building a Game Development Portfolio"
+    "Building a Game Development Portfolio",
+    "The relationship between developer and player"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -74,7 +75,7 @@
     "https://unity.com/blog/google-play-unity-program",
     "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer"
   ],
-  "category_index": 7,
+  "category_index": 0,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -275,11 +276,18 @@
     "shooter5.jpg",
     "shooter4.jpg",
     "shooter3.jpg",
-    "shooter8.jpg"
+    "shooter8.jpg",
+    "6.jpg",
+    "7.jpg",
+    "3.jpg",
+    "8.jpg",
+    "1.jpg",
+    "5.jpg",
+    "4.jpg",
+    "2.jpg"
   ],
   "bot_posts": {
     "instagram": [
-      "6adf1f9ea4ca599b2445989c",
       "6ae06ff8bb05e759120585e1",
       "6ae1cbec5719a3c4c810e7d7",
       "6ae322e242a28ed294020bb4",
@@ -328,7 +336,8 @@
       "6b22a7e8744d71b5eb8737bf",
       "6b25084b56e670e556ccac8b",
       "6b26538226775268ff40e4ba",
-      "6b27a5a5c7a6e541bd26d665"
+      "6b27a5a5c7a6e541bd26d665",
+      "6b290d8a47258d916e218fa4"
     ]
   }
 }
