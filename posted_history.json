@@ -64,7 +64,8 @@
     "Game Jam Survival Strategies",
     "Building a Game Development Portfolio",
     "The relationship between developer and player",
-    "Game development version control habits"
+    "Game development version control habits",
+    "Indie game launch reality"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -74,9 +75,10 @@
     "https://www.gamesindustry.biz/how-to-protect-your-ip-against-the-army-of-ai-clones",
     "https://www.gamesindustry.biz/unreal-engine-6-wont-include-blueprints-or-actor-gameplay-framework",
     "https://unity.com/blog/google-play-unity-program",
-    "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer"
+    "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
+    "https://80.lv/articles/you-can-do-everything-right-and-your-indie-game-can-still-fail/"
   ],
-  "category_index": 1,
+  "category_index": 2,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -285,11 +287,16 @@
     "4.jpg",
     "2.jpg",
     "8.jpg",
-    "3.jpg"
+    "3.jpg",
+    "s2.jpg",
+    "s6.jpg",
+    "s1.jpg",
+    "s4.jpg",
+    "s5.jpg",
+    "s3.jpg"
   ],
   "bot_posts": {
     "instagram": [
-      "6ae1cbec5719a3c4c810e7d7",
       "6ae322e242a28ed294020bb4",
       "6ae4746714812ff5967552c1",
       "6ae5be82eaa24d6f9a6a52ea",
@@ -338,7 +345,8 @@
       "6b26538226775268ff40e4ba",
       "6b27a5a5c7a6e541bd26d665",
       "6b290d8a47258d916e218fa4",
-      "6b2a57d94922e6db937f7f29"
+      "6b2a57d94922e6db937f7f29",
+      "6b2baba1f246ed45ed149fc9"
     ]
   }
 }
