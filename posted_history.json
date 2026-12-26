@@ -67,7 +67,8 @@
     "Game development version control habits",
     "Indie game launch reality",
     "Improving Unreal Engine Performance with Culling",
-    "The Principle of Game Feel"
+    "The Principle of Game Feel",
+    "Solo versus Team Development"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -80,7 +81,7 @@
     "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
     "https://80.lv/articles/you-can-do-everything-right-and-your-indie-game-can-still-fail/"
   ],
-  "category_index": 4,
+  "category_index": 5,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -295,11 +296,18 @@
     "s2.jpg",
     "s6.jpg",
     "s1.jpg",
-    "s3.jpg"
+    "s3.jpg",
+    "itt1.jpg",
+    "itt3.jpg",
+    "itt7.jpg",
+    "itt8.jpg",
+    "itt2.jpg",
+    "itt5.jpg",
+    "itt4.jpg",
+    "itt6.jpg"
   ],
   "bot_posts": {
     "instagram": [
-      "6ae5be82eaa24d6f9a6a52ea",
       "6ae71bac21c807e9d5b3f73d",
       "6ae87ae7e79c76ff1d215588",
       "6ae9c71bf81926b9329229eb",
@@ -348,7 +356,8 @@
       "6b2a57d94922e6db937f7f29",
       "6b2baba1f246ed45ed149fc9",
       "6b2cfd6619ced2050aadee8c",
-      "6b2e50f82b0a871074c828e0"
+      "6b2e50f82b0a871074c828e0",
+      "6b2f9baeb240e18b87e5713f"
     ]
   }
 }
