@@ -71,7 +71,8 @@
     "Solo versus Team Development",
     "Effective Game Jam Participation",
     "Game industry career entry",
-    "The hidden cost of game mechanics"
+    "The hidden cost of game mechanics",
+    "Game Development Scoping Strategy"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -84,7 +85,7 @@
     "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
     "https://80.lv/articles/you-can-do-everything-right-and-your-indie-game-can-still-fail/"
   ],
-  "category_index": 0,
+  "category_index": 1,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -300,18 +301,17 @@
     "s6.jpg",
     "s1.jpg",
     "s3.jpg",
+    "itt1.jpg",
+    "itt5.jpg",
+    "itt6.jpg",
     "itt2.jpg",
     "itt8.jpg",
-    "itt5.jpg",
     "itt3.jpg",
-    "itt7.jpg",
-    "itt6.jpg",
     "itt4.jpg",
-    "itt1.jpg"
+    "itt7.jpg"
   ],
   "bot_posts": {
     "instagram": [
-      "6aeb1bea400b4e9be06bfb89",
       "6aec6d5f507ac1b75df716ee",
       "6aedbddf05414bc10aebcac0",
       "6aef02c8af7e526d43171f35",
@@ -360,7 +360,8 @@
       "6b2f9baeb240e18b87e5713f",
       "6b30eeded03096894376b287",
       "6b325a4868f15583ca2d8941",
-      "6b33a0847e0aa6b99b255b00"
+      "6b33a0847e0aa6b99b255b00",
+      "6b34eb822d966fc1e39231b6"
     ]
   }
 }
