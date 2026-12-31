@@ -72,7 +72,8 @@
     "Effective Game Jam Participation",
     "Game industry career entry",
     "The hidden cost of game mechanics",
-    "Game Development Scoping Strategy"
+    "Game Development Scoping Strategy",
+    "AI integration in game development"
   ],
   "links": [
     "https://www.gamesindustry.biz/how-to-run-an-indie-game-studio-part-3-dealing-with-issues",
@@ -83,9 +84,10 @@
     "https://www.gamesindustry.biz/unreal-engine-6-wont-include-blueprints-or-actor-gameplay-framework",
     "https://unity.com/blog/google-play-unity-program",
     "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
-    "https://80.lv/articles/you-can-do-everything-right-and-your-indie-game-can-still-fail/"
+    "https://80.lv/articles/you-can-do-everything-right-and-your-indie-game-can-still-fail/",
+    "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years/"
   ],
-  "category_index": 1,
+  "category_index": 2,
   "recent_backgrounds": [
     "e986beeb585ff0103c41b1c076d9af5b.webp",
     "ZJW4jdJASCeMadZP7ZV88w.webp",
@@ -301,18 +303,17 @@
     "s6.jpg",
     "s1.jpg",
     "s3.jpg",
-    "itt1.jpg",
-    "itt5.jpg",
-    "itt6.jpg",
-    "itt2.jpg",
-    "itt8.jpg",
+    "itt7.jpg",
     "itt3.jpg",
+    "itt2.jpg",
+    "itt5.jpg",
+    "itt8.jpg",
+    "itt1.jpg",
     "itt4.jpg",
-    "itt7.jpg"
+    "itt6.jpg"
   ],
   "bot_posts": {
     "instagram": [
-      "6aec6d5f507ac1b75df716ee",
       "6aedbddf05414bc10aebcac0",
       "6aef02c8af7e526d43171f35",
       "6af05655229bf05dafa7a576",
@@ -361,7 +362,8 @@
       "6b30eeded03096894376b287",
       "6b325a4868f15583ca2d8941",
       "6b33a0847e0aa6b99b255b00",
-      "6b34eb822d966fc1e39231b6"
+      "6b34eb822d966fc1e39231b6",
+      "6b3642771ce30ac4b7711745"
     ]
   }
 }
